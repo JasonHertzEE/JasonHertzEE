@@ -2,7 +2,7 @@ I am an electrical engineer working in laboratory automation. I enjoy designing 
 <br />
 jason.hertz.ee@gmail.com
 <br />
-<a href="www.linkedin.com/in/jason-hertz-9854b223b">LinkedIn Profile</a>
+<a href="https://www.linkedin.com/in/jason-hertz-9854b223b/">LinkedIn Profile</a>
 
 <!--
 **JasonHertzEE/JasonHertzEE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
