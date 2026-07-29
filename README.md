@@ -1,4 +1,6 @@
-## Hi there 👋
+I am an electrical engineer working in laboratory automation. I enjoy designing electronic systems and developing PCBs.
+jason.hertz.ee@gmail.com
+<a href="www.linkedin.com/in/jason-hertz-9854b223b">LinkedIn Profile</a>
 
 <!--
 **JasonHertzEE/JasonHertzEE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
