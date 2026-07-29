@@ -1,4 +1,5 @@
 I am an electrical engineer working in laboratory automation. I enjoy designing electronic systems and developing PCBs.
+<br />
 jason.hertz.ee@gmail.com
 <br />
 <a href="www.linkedin.com/in/jason-hertz-9854b223b">LinkedIn Profile</a>
