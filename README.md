@@ -3,6 +3,7 @@ I am an electrical engineer working in laboratory automation. I enjoy designing 
 jason.hertz.ee@gmail.com
 <br />
 <a href="https://www.linkedin.com/in/jason-hertz-9854b223b/">LinkedIn Profile</a>
+NCEES FE Electrical and Computer <a href="https://www.credly.com/badges/b22038dc-c42b-4f7b-a979-b240c292fa54/public_url">Badge</a>, <a href="https://account.ncees.org/rn/2701984-2024770-182b4cf">Passed</a>
 
 <!--
 **JasonHertzEE/JasonHertzEE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
